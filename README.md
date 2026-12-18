@@ -1,6 +1,21 @@
+<div align="center">
+
+<a href="https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=js-points">
+    <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hexlet/brand-assets/master/images/svg/hexlet_wordmark_white_rus.svg">
+        <img src="https://raw.githubusercontent.com/Hexlet/brand-assets/master/images/svg/hexlet_wordmark_primary_rus.svg" alt="Хекслет" height="64">
+    </picture>
+</a>
+
 # js-points
 
-[![github action status](https://github.com/hexlet-components/js-points/workflows/Node%20CI/badge.svg)](https://github.com/hexlet-components/js-points/actions)
+[![CI](https://github.com/hexlet-components/js-points/actions/workflows/nodeci.yml/badge.svg)](https://github.com/hexlet-components/js-points/actions/workflows/nodeci.yml)
+[![Check](https://github.com/hexlet-components/js-points/actions/workflows/check.yml/badge.svg)](https://github.com/hexlet-components/js-points/actions/workflows/check.yml)
+
+</div>
+
+Проект создаёт и поддерживает команда [Хекслета](https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=js-points), образовательного проекта.
+
 [![Gitpod ready-to-code](https://img.shields.io/badge/Gitpod-ready--to--code-blue?logo=gitpod)](https://gitpod.io/#https://github.com/hexlet-components/js-points/blob/master/index.js)
 
 ## Зачем это нужно
@@ -32,9 +47,3 @@ quadrant(point); // 1
 ```
 
 For more information, see the [Full Documentation](https://github.com/hexlet-components/js-points/tree/master/docs)
-
----
-
-[![Hexlet Ltd. logo](https://raw.githubusercontent.com/Hexlet/assets/master/images/hexlet_logo128.png)](https://hexlet.io?utm_source=github&utm_medium=link&utm_campaign=js-points)
-
-This repository is created and maintained by the team and the community of Hexlet, an educational project. [Read more about Hexlet](https://hexlet.io?utm_source=github&utm_medium=link&utm_campaign=js-points).
